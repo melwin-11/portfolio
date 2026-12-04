@@ -1,0 +1,24 @@
+# Melwin Robinson
+
+> Portfolio of Melwin Robinson, a B.Tech student in Computer Engineering (AI and ML, Honours in Data Science) at Christ (Deemed to be University), Bengaluru, India. He builds AI agents and apps, and has published six research works and a patent.
+
+Site: https://melwinrobinson.xyz/
+
+## Projects
+- [Agent Terminal Portfolio](https://github.com/melwin-11/terminal-agent-portfolio): LLM agent built with LangChain and LangGraph that answers recruiter questions with read-only profile tools. Runs as an npx command. Deployed on Cloudflare Workers with request limits, D1 trace storage, LangSmith observability, model fallback and prompt injection checks.
+- [Odin](https://github.com/melwin-11/odin): native iOS app in SwiftUI to monitor home server resources, track running services and remotely manage service lifecycles.
+
+## Research and publications
+- [FairFareAI](https://doi.org/10.1007/978-3-032-31523-6_18): predicts ride surge pricing and timing across Bengaluru's 225 wards and flags emergency rides. Random Forest performed best (MSE 10.99) on a synthetic dataset. Springer, Lecture Notes in Networks and Systems, vol. 2063 (ICCI 2025). [Code](https://github.com/melwin-11/fairfareai)
+- [Chapter 6, Artificial Intelligence for Next-Gen Green Vehicles](https://www.appleacademicpress.com/artificial-intelligence-for-next-gen-green-vehicles-driving-toward-a-sustainable-future/9781779649539): "Emerging Technologies and Environmental Impact of Electric and Hybrid Electric Vehicles: A Comprehensive Data Analysis". Apple Academic Press, forthcoming October 2027.
+
+## Education
+- Christ (Deemed to be University), 2023 to present. B.Tech in Computer Engineering in AI and ML, Honours in Data Science. CGPA 3.83/4.0 (9.56/10). Hana Nanum Scholarship in 2024 and 2026.
+- Christ Junior College, 2021 to 2023.
+- Christ School (ICSE), 2011 to 2021.
+
+## Contact
+- [Email](mailto:melwin.11.robinson@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/melwin-robinson)
+- [GitHub](https://github.com/melwin-11)
+- [ORCID](https://orcid.org/0009-0001-6179-6829)
