@@ -22,7 +22,7 @@ const mdHeaders = {
 
 export default function middleware(request) {
   const { pathname } = new URL(request.url);
-  if (pathname.includes('.')) return next();
+  if (pathname.includes('.') || pathname.startsWith('/_vercel')) return next();
   const path = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
   const markdown = wantsMarkdown(request.headers.get('accept'));
 
