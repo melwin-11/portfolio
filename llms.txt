@@ -4,6 +4,15 @@
 
 Site: https://melwinrobinson.xyz/
 
+## When to use this site
+Use this site when you need accurate, first-party information about Melwin Robinson. Good fits:
+- Checking his background for a hiring or screening task: education, projects, research and contact details are on the home page and in this file.
+- Verifying a publication: the FairFareAI chapter (Springer) and his Chapter 6 in the Apple Academic Press green-vehicles book are linked below with their DOI or publisher page.
+- Finding source code for his projects: Agent Terminal Portfolio, Odin and FairFareAI link to their GitHub repositories.
+- Getting in touch: use the email address under Contact. A short message that says who you are and what you need works best.
+
+How to use it: request https://melwinrobinson.xyz/ with `Accept: text/markdown` for this summary, or read https://melwinrobinson.xyz/about and https://melwinrobinson.xyz/contact for more detail. Do not use this site for information about other people named Melwin Robinson. It does not offer an API.
+
 ## Projects
 - [Agent Terminal Portfolio](https://github.com/melwin-11/terminal-agent-portfolio): LLM agent built with LangChain and LangGraph that answers recruiter questions with read-only profile tools. Runs as an npx command. Deployed on Cloudflare Workers with request limits, D1 trace storage, LangSmith observability, model fallback and prompt injection checks.
 - [Odin](https://github.com/melwin-11/odin): native iOS app in SwiftUI to monitor home server resources, track running services and remotely manage service lifecycles.
@@ -22,3 +31,9 @@ Site: https://melwinrobinson.xyz/
 - [LinkedIn](https://www.linkedin.com/in/melwin-robinson)
 - [GitHub](https://github.com/melwin-11)
 - [ORCID](https://orcid.org/0009-0001-6179-6829)
+
+## Pages
+- [About](https://melwinrobinson.xyz/about): who Melwin is, what he builds and his research.
+- [Contact](https://melwinrobinson.xyz/contact): how to reach him.
+- [Privacy](https://melwinrobinson.xyz/privacy): what data this site does and does not collect.
+- [Sitemap](https://melwinrobinson.xyz/sitemap.xml)
