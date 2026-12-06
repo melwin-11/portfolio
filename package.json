@@ -2,6 +2,11 @@
   "name": "melwin-portfolio",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test" },
-  "dependencies": { "@vercel/functions": "^2.0.0" }
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/functions": "^2.0.0"
+  }
 }
