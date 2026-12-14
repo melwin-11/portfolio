@@ -80,7 +80,7 @@ a{color:inherit}
 .js .pn{position:absolute;inset:0;margin:auto;min-height:0;height:100%;max-height:100%}
 .pn figure{margin:0;display:grid;place-items:center}
 .pn img{max-height:58svh;width:auto;image-rendering:auto}
-.pn img.px{image-rendering:pixelated;width:min(70%,22rem)}
+.pn img.px{image-rendering:pixelated;width:min(70%,22rem,58svh);height:auto}
 .pn img.tp{border-radius:14px;max-height:52svh}
 .pn h3{font-weight:800;font-size:clamp(3rem,9vw,8rem);line-height:.85;letter-spacing:-.05em;margin:0 0 1rem}
 .pn p{margin:0;max-width:26rem}
@@ -139,7 +139,7 @@ a{color:inherit}
 .rail{position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--silver);border-radius:3px}
 .fill{display:block;height:100%;background:var(--red);border-radius:3px;transform-origin:top}
 .cat{position:absolute;left:3px;top:0;width:clamp(52px,7vw,84px);z-index:2;pointer-events:none}
-.nd{position:relative;padding-bottom:clamp(4rem,12vw,9rem);opacity:.25;transform:translateX(24px);transition:opacity .5s,transform .5s}
+.nd{position:relative;padding-bottom:clamp(4rem,12vw,9rem);opacity:.65;transform:translateX(24px);transition:opacity .5s,transform .5s}
 .nd:last-child{padding-bottom:0}
 .nd.on{opacity:1;transform:none}
 .nd::before{content:"";position:absolute;left:calc(-3.2rem - 6px);top:.7rem;width:18px;height:18px;border:3px solid var(--line);background:var(--bg);border-radius:50%;transition:background .3s}
@@ -163,7 +163,7 @@ footer a{text-decoration-thickness:3px;text-underline-offset:.25em}
 footer small{display:block;margin-top:3rem;font-size:.95rem}
 .s-spider{width:clamp(110px,18vw,260px);right:6%;top:8%}
 .s-star2{width:clamp(60px,8vw,120px);right:26%;top:42%}
-@media (max-width:760px){.grid{grid-template-columns:1fr}.pn{grid-template-columns:1fr;text-align:center;gap:1rem}.pn p{margin:0 auto}.pn img{max-height:26svh}.pn h3{font-size:3.2rem}.tr{margin-left:auto;margin-right:auto}.tr li:last-child{display:none}.s-star{left:6%;top:12%}.s-cat{bottom:7%;left:3%}.s-globe{right:4%;top:20%}.s-note{right:2%;bottom:2%}}
+@media (max-width:760px){.grid{grid-template-columns:1fr}.pn{grid-template-columns:1fr;text-align:center;gap:1rem}.pn p{margin:0 auto}.pn img{max-height:26svh}.pn img.px{width:min(70%,22rem,26svh)}.pn h3{font-size:3.2rem}.tr{margin-left:auto;margin-right:auto}.tr li:last-child{display:none}.s-star{left:6%;top:12%}.s-cat{bottom:7%;left:3%}.s-globe{right:4%;top:20%}.s-note{right:2%;bottom:2%}}
 @media (prefers-reduced-motion:reduce){.win{transition:none}}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -188,7 +188,7 @@ footer small a{margin-right:1rem}
   <div class="names" aria-hidden="true"><p class="nm a">melwin</p><p class="nm b">robinson</p></div>
   <h1 class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Melwin Robinson</h1>
   <div class="fig">
-    <video id="v" muted playsinline preload="auto" src="/assets/intro.mp4" hidden></video>
+    <video id="v" muted playsinline preload="auto" src="/assets/intro.mp4" hidden><track kind="captions" src="/assets/captions.vtt" srclang="en" label="No dialogue"></video>
     <canvas id="c" width="264" height="816" role="img" aria-label="Melwin, a sticker of him taking a mirror selfie, unfolds out of a piece of paper. Click to replay."></canvas>
     <img id="still" data-i="still" src="/assets/still.webp" alt="Melwin taking a mirror selfie" hidden>
   </div>
@@ -233,13 +233,13 @@ footer small a{margin-right:1rem}
       <p>An LLM-powered agent built with LangChain and LangGraph that answers recruiter questions using read-only profile tools. It ships as an npx command, so it runs with no setup.</p>
       <p class="n">Deployed on Cloudflare Workers with request limits, D1 trace storage, LangSmith observability, model fallback, and prompt injection checks for reliability and safety.</p>
       <p class="n">Built with LangChain, LangGraph, Cloudflare Workers</p>
-      <p class="n"><a class="btn" href="https://github.com/melwin-11/terminal-agent-portfolio" target="_blank" rel="noopener">source code</a></p></article>
+      <p class="n"><a class="btn" href="https://github.com/melwin-11/terminal-agent-portfolio" aria-label="Source code for Agent Terminal Portfolio" target="_blank" rel="noopener">source code</a></p></article>
     <article class="win"><div class="tb">odin.exe<span><i></i><i></i></span></div>
       <div class="hd"><b class="big">odin</b></div>
       <p>A native iOS app built with SwiftUI on an AWS EC2 Mac M4 Metal instance to monitor home server resources, track running services, and remotely manage service lifecycles.</p>
       <p class="n">Implemented on-demand deployment of services.</p>
       <p class="n">Built with SwiftUI, Xcode</p>
-      <p class="n"><a class="btn" href="https://github.com/melwin-11/odin" target="_blank" rel="noopener">source code</a></p></article>
+      <p class="n"><a class="btn" href="https://github.com/melwin-11/odin" aria-label="Source code for Odin" target="_blank" rel="noopener">source code</a></p></article>
     <article class="win"><div class="tb">green-vehicles-book.exe<span><i></i><i></i></span></div>
       <div class="hd"><b class="big">author of chapter 6</b></div>
       <p>Emerging Technologies and Environmental Impact of Electric and Hybrid Electric Vehicles: A Comprehensive Data Analysis, in the book Artificial Intelligence for Next-Gen Green Vehicles.</p>
@@ -295,10 +295,37 @@ footer small a{margin-right:1rem}
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const v=$('#v'),cv=$('#c'),still=$('#still'),cx=cv.getContext('2d',{willReadFrequently:true});
+const v=$('#v'),cv=$('#c'),still=$('#still');
 
-/* chroma key: drop the green, despill the edges */
+/* chroma key on the GPU: drop the green, despill the edges */
+const gl=cv.getContext('webgl',{premultipliedAlpha:true,antialias:false}),cx=gl?null:cv.getContext('2d',{willReadFrequently:true});
+let glOK=false,tex;
+if(gl){
+  const sh=(ty,src)=>{const o=gl.createShader(ty);gl.shaderSource(o,src);gl.compileShader(o);return o};
+  const pr=gl.createProgram();
+  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 u;void main(){u=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}'));
+  gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,'precision mediump float;uniform sampler2D t;varying vec2 u;void main(){vec4 c=texture2D(t,u);float m=max(c.r,c.b),k=c.g-m;float a=k>.1765?0.:(k>.047?(.1765-k)/.1294:1.);if(k>0.)c.g=m;gl_FragColor=vec4(c.rgb*a,a);}'));
+  gl.linkProgram(pr);
+  glOK=gl.getProgramParameter(pr,gl.LINK_STATUS);
+  if(glOK){
+    gl.useProgram(pr);
+    const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+    const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+    tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+    gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);
+  } else { queueMicrotask(()=>useStill()); }
+}
 function key(){
+  if(glOK){
+    gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,v);
+    gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+    return;
+  }
+  if(!cx) return;
   cx.drawImage(v,0,0,cv.width,cv.height);
   const d=cx.getImageData(0,0,cv.width,cv.height),p=d.data;
   for(let i=0;i<p.length;i+=4){
@@ -336,15 +363,14 @@ if(!RM){
   /* the one orchestrated moment: paper unfolds, then name and stickers land */
   const chars=window.SplitText?new SplitText('.nm',{type:'chars'}).chars:$$('.nm');
   gsap.set('.hero .st',{scale:0,rotate:()=>gsap.utils.random(-25,25)});
-  gsap.set(['.hi','.hint'],{opacity:0});
+  
   gsap.timeline({delay:.3})
     .from(chars,{yPercent:120,opacity:0,stagger:.035,duration:.9,ease:'power4.out'},1.5)
-    .to('.hero .st',{scale:1,stagger:.15,duration:1,ease:'elastic.out(1,.5)'},2.3)
-    .to(['.hi','.hint'],{opacity:1,duration:.6},2.8);
+    .to('.hero .st',{scale:1,stagger:.15,duration:1,ease:'elastic.out(1,.5)'},2.3);
   if(window.ScrollTrigger){
     if(window.SplitText){
       const w=new SplitText('.q',{type:'words'}).words;
-      gsap.from(w,{opacity:.12,stagger:.08,ease:'none',scrollTrigger:{trigger:'.q',start:'top 80%',end:'bottom 50%',scrub:true}});
+      gsap.from(w,{opacity:.55,stagger:.08,ease:'none',scrollTrigger:{trigger:'.q',start:'top 80%',end:'bottom 50%',scrub:true}});
     }
     /* pinned stage: each scroll beat swaps the object and the skill */
     const P=$$('.pn');
