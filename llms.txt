@@ -21,6 +21,8 @@ How to use it: request https://melwinrobinson.xyz/ with `Accept: text/markdown` 
 - [FairFareAI](https://doi.org/10.1007/978-3-032-31523-6_18): predicts ride surge pricing and timing across Bengaluru's 225 wards and flags emergency rides. Random Forest performed best (MSE 10.99) on a synthetic dataset. Springer, Lecture Notes in Networks and Systems, vol. 2063 (ICCI 2025). [Code](https://github.com/melwin-11/fairfareai)
 - [Chapter 6, Artificial Intelligence for Next-Gen Green Vehicles](https://www.appleacademicpress.com/artificial-intelligence-for-next-gen-green-vehicles-driving-toward-a-sustainable-future/9781779649539): "Emerging Technologies and Environmental Impact of Electric and Hybrid Electric Vehicles: A Comprehensive Data Analysis". Apple Academic Press, forthcoming October 2027.
 
+- Patent, application no. 202641145691, dated December 11, 2026: "Computer-Implemented System and Method for Verifying Digital Forensic Investigation Findings". An AI system that answers natural-language forensic queries by running read-only inspection tools on data extracted from disk images, logs every inspection for chain of custody, and verifies each finding against the forensic database before presenting it.
+
 ## Education
 - Christ (Deemed to be University), 2023 to present. B.Tech in Computer Engineering in AI and ML, Honours in Data Science. CGPA 3.83/4.0 (9.56/10). Hana Nanum Scholarship in 2024 and 2026.
 - Christ Junior College, 2021 to 2023.
