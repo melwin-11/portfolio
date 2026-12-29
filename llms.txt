@@ -22,6 +22,8 @@ How to use it: request https://melwinrobinson.xyz/ with `Accept: text/markdown` 
 - [Chapter 6, Artificial Intelligence for Next-Gen Green Vehicles](https://www.appleacademicpress.com/artificial-intelligence-for-next-gen-green-vehicles-driving-toward-a-sustainable-future/9781779649539): "Emerging Technologies and Environmental Impact of Electric and Hybrid Electric Vehicles: A Comprehensive Data Analysis". Apple Academic Press, forthcoming October 2027.
 
 - Patent, application no. 202641145691, dated December 11, 2026: "Computer-Implemented System and Method for Verifying Digital Forensic Investigation Findings". An AI system that answers natural-language forensic queries by running read-only inspection tools on data extracted from disk images, logs every inspection for chain of custody, and verifies each finding against the forensic database before presenting it.
+- STAI 2026: "Automated Pneumonia Diagnosis via SOTA Image Classifiers".
+- SCIS 2026: "Adaptive Multi Agent Digital Forensics Through LLM Based Tool Routing and Evidence Grounded Reasoning".
 
 ## Education
 - Christ (Deemed to be University), 2023 to present. B.Tech in Computer Engineering in AI and ML, Honours in Data Science. CGPA 3.83/4.0 (9.56/10). Hana Nanum Scholarship in 2024 and 2026.
