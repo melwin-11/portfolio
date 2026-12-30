@@ -177,41 +177,12 @@ footer small a{margin-right:1rem}
 /* melwin-mobile-hero */
 @media (max-width:600px){.names{justify-content:space-between;padding:13svh 4vw 15svh}.fig{height:min(56svh,34rem);margin-top:0}.nm{font-size:clamp(3.4rem,20vw,6rem)}.s-cat{bottom:4%;left:3%;width:clamp(80px,22vw,120px)}.s-star{top:8%;left:auto;right:6%;width:clamp(56px,16vw,90px)}.s-globe{top:27%;right:4%;width:clamp(56px,15vw,84px)}}
 .win.wide{grid-column:1/-1}
-/* research shelf */
+/* research shelf (EasyUI Bookshelf, loaded on demand) */
 .sf{padding:clamp(4rem,10vw,8rem) 6vw;max-width:80rem;margin:0 auto}
 .sf h2{font-weight:800;font-size:clamp(2.4rem,7vw,6.4rem);line-height:.9;letter-spacing:-.05em;margin:0 0 1rem}
-.sf-sub{margin:0 0 2.5rem;max-width:30rem}
-.sf-stage{position:relative;min-height:clamp(320px,42vw,440px);transition:min-height .4s}
-.sf-row{--u:clamp(52px,11.5vw,98px);--sc:1;list-style:none;margin:0;padding:0;display:flex;align-items:flex-end;justify-content:center;gap:2px;height:clamp(240px,34vw,360px);border-bottom:6px solid var(--ink);transition:opacity .4s,filter .4s}
-.sf-row.dim{opacity:.16;filter:blur(2px);pointer-events:none}
-.sf-bk{flex:none;width:var(--w);height:var(--h)}
-.sf-sp{all:unset;box-sizing:border-box;display:block;position:relative;width:100%;height:100%;cursor:pointer;background:var(--c);color:var(--t);border-radius:5px 5px 0 0;box-shadow:inset -7px 0 0 rgba(0,0,0,.16),inset 3px 0 0 rgba(255,255,255,.16);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.sf-sp::before,.sf-sp::after{content:"";position:absolute;left:0;right:0;background:var(--b)}
-.sf-sp::before{top:16px;height:7px}.sf-sp::after{bottom:46px;height:4px}
-.sf-bk:hover .sf-sp,.sf-sp:focus-visible{transform:translateY(-14px)}
-.sf-sp:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-.sf-lb{position:absolute;inset:34px 0 60px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font-weight:800;letter-spacing:-.025em;line-height:1;font-size:calc(var(--fs)*var(--sc))}
-.sf-ty{position:absolute;left:0;right:0;bottom:13px;text-align:center;font-size:.66rem;font-weight:700;letter-spacing:.01em;text-transform:uppercase}
-.sf-cap{margin:1.2rem auto 0;text-align:center;font-weight:800;font-size:clamp(1.1rem,2.2vw,1.55rem);letter-spacing:-.03em;line-height:1.15;min-height:2.4em;max-width:46rem}
-.sf-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.sf-op{position:absolute;left:0;right:0;top:0;z-index:3;display:grid;justify-items:center;gap:1.2rem}
-.sf-op[hidden]{display:none}
-.sf-bx{display:grid;grid-template-columns:1fr 1fr;width:min(100%,58rem);background:var(--c);padding:10px;border-radius:12px;box-shadow:0 26px 50px -22px rgba(14,22,54,.65);perspective:1800px;color:#161616}
-.sf-pg{background:#fbf3e7;padding:clamp(1.1rem,3vw,2.2rem);min-height:clamp(250px,30vw,360px);display:flex;flex-direction:column;justify-content:center;gap:.7rem}
-.sf-pg.l{border-radius:6px 0 0 6px;box-shadow:inset -10px 0 14px -12px rgba(0,0,0,.35)}
-.sf-pg.r{border-radius:0 6px 6px 0;transform-origin:left center;backface-visibility:hidden;box-shadow:inset 10px 0 14px -12px rgba(0,0,0,.35)}
-.sf-pg .k{font-weight:800;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;color:#7a1d1a}
-.sf-pg h3{margin:0;font-weight:800;font-size:clamp(1.25rem,2.6vw,2rem);line-height:1.06;letter-spacing:-.035em}
-.sf-pg p{margin:0}.sf-pg .v{font-weight:600;color:#4a4f66}.sf-pg .s{font-size:1.05rem}
-.sf-ac{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
-.sf-ac a{display:inline-block;padding:.55rem 1rem;border:3px solid #0e1636;background:#0e1636;color:#fbf3e7;font-weight:800;text-decoration:none}
-.sf-ac a:hover{background:transparent;color:#0e1636}
-.sf-ac .no{font-weight:600;color:#4a4f66}
-.sf-x{padding:.55rem 1.2rem;border:3px solid var(--ink);background:var(--bg);color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
-.sf-x:hover{background:var(--ink);color:var(--bg)}
-.sf-x:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-@media (max-width:700px){.sf-row{--sc:.78}.sf-ty{font-size:.56rem;letter-spacing:0}.sf-bx{grid-template-columns:1fr}.sf-pg{min-height:0}.sf-pg.l,.sf-pg.r{border-radius:6px}}
-@media (prefers-reduced-motion:reduce){.sf-sp,.sf-row,.sf-stage{transition:none}}
+.sf-sub{margin:0 0 2rem;max-width:34rem}
+research-shelf{display:block;min-height:320px}
+research-shelf:not(:defined) ol{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -263,21 +234,17 @@ footer small a{margin-right:1rem}
 
 <section class="sf" id="research">
   <h2>research &amp; patents</h2>
-  <p class="sf-sub">Every paper and patent is a book. Pick one.</p>
-  <div class="sf-stage">
-    <ol class="sf-row">
-    <li class="sf-bk" style="--c:#e8332e;--t:#fff;--b:#f4efe2;--w:calc(var(--u)*0.95);--h:96%;--fs:27px" data-t="Data Driven Insights for Intelligent Ride Service Recommendations with FairFareAI on Indian Roads"><button class="sf-sp" type="button" aria-expanded="false" aria-label="ICCI 2026, research paper: Data Driven Insights for Intelligent Ride Service Recommendations with FairFareAI on Indian Roads"><span class="sf-lb">ICCI 2026</span><span class="sf-ty">Paper</span></button><div class="sf-vh" inert><span class="k">Research paper</span><h3>Data Driven Insights for Intelligent Ride Service Recommendations with FairFareAI on Indian Roads</h3><p class="v">ICCI 2026. Springer, Lecture Notes in Networks and Systems, vol. 2063.</p><p class="s">FairFareAI predicts ride surge pricing and its timing across Bengaluru’s 225 wards and flags emergency rides so surge can be capped. A Random Forest model scored best (MSE 10.99).</p><a href="https://doi.org/10.1007/978-3-032-31523-6_18" target="_blank" rel="noopener">Read the paper</a><a href="https://github.com/melwin-11/fairfareai" target="_blank" rel="noopener">Source code</a></div></li>
-    <li class="sf-bk" style="--c:#2740d4;--t:#fff;--b:#f4efe2;--w:calc(var(--u)*0.85);--h:100%;--fs:17.3px" data-t="Artificial Intelligence for Next Gen Green Vehicles"><button class="sf-sp" type="button" aria-expanded="false" aria-label="Apple Academic Press, book chapter: Artificial Intelligence for Next Gen Green Vehicles"><span class="sf-lb">Apple Academic Press</span><span class="sf-ty">Chapter</span></button><div class="sf-vh" inert><span class="k">Book chapter</span><h3>Artificial Intelligence for Next Gen Green Vehicles</h3><p class="v">Apple Academic Press, Frontiers of Mechanical and Industrial Engineering series. Forthcoming October 2027.</p><p class="s">Chapter 6: Emerging Technologies and Environmental Impact of Electric and Hybrid Electric Vehicles: A Comprehensive Data Analysis.</p><a href="https://www.appleacademicpress.com/artificial-intelligence-for-next-gen-green-vehicles-driving-toward-a-sustainable-future/9781779649539" target="_blank" rel="noopener">See the book</a></div></li>
-    <li class="sf-bk" style="--c:#f2b92f;--t:#0e1636;--b:#0e1636;--w:calc(var(--u)*1.0);--h:90%;--fs:27px" data-t="Automated Pneumonia Diagnosis via SOTA Image Classifiers"><button class="sf-sp" type="button" aria-expanded="false" aria-label="STAI 2026, research paper: Automated Pneumonia Diagnosis via SOTA Image Classifiers"><span class="sf-lb">STAI 2026</span><span class="sf-ty">Paper</span></button><div class="sf-vh" inert><span class="k">Research paper</span><h3>Automated Pneumonia Diagnosis via SOTA Image Classifiers</h3><p class="v">STAI 2026.</p><p class="s">Automated pneumonia diagnosis using state-of-the-art image classifiers.</p></div></li>
-    <li class="sf-bk" style="--c:#f4efe2;--t:#0e1636;--b:#e8332e;--w:calc(var(--u)*0.9);--h:98%;--fs:27px" data-t="Adaptive Multi Agent Digital Forensics Through LLM Based Tool Routing and Evidence Grounded Reasoning"><button class="sf-sp" type="button" aria-expanded="false" aria-label="SCIS 2026, research paper: Adaptive Multi Agent Digital Forensics Through LLM Based Tool Routing and Evidence Grounded Reasoning"><span class="sf-lb">SCIS 2026</span><span class="sf-ty">Paper</span></button><div class="sf-vh" inert><span class="k">Research paper</span><h3>Adaptive Multi Agent Digital Forensics Through LLM Based Tool Routing and Evidence Grounded Reasoning</h3><p class="v">SCIS 2026.</p><p class="s">A multi-agent approach to digital forensics in which an LLM routes each investigation step to the right forensic tool and grounds its conclusions in the evidence.</p></div></li>
-    <li class="sf-bk" style="--c:#13795b;--t:#fff;--b:#f4efe2;--w:calc(var(--u)*0.98);--h:93%;--fs:27px" data-t="Computer-Implemented System and Method for Verifying Digital Forensic Investigation Findings"><button class="sf-sp" type="button" aria-expanded="false" aria-label="Patent, patent: Computer-Implemented System and Method for Verifying Digital Forensic Investigation Findings"><span class="sf-lb">Patent</span><span class="sf-ty">2026</span></button><div class="sf-vh" inert><span class="k">Patent</span><h3>Computer-Implemented System and Method for Verifying Digital Forensic Investigation Findings</h3><p class="v">Patent application no. 202641145691, dated December 11, 2026.</p><p class="s">Investigators ask questions in natural language and an AI reasoning engine runs read-only forensic tools on disk-image data. Every inspection is logged for chain of custody, and each finding is checked against the forensic database before it is shown.</p></div></li>
+  <p class="sf-sub">Every paper and patent is a book. Hover, tap, or use the arrow keys.</p>
+  <research-shelf aria-label="Research papers and patent">
+    <ol>
+      <li data-id="icci-2026" data-label="ICCI 2026" data-kind="Research paper" data-year="2026" data-color="#e8332e" data-pages="260"><h3>Data Driven Insights for Intelligent Ride Service Recommendations with FairFareAI on Indian Roads</h3><p class="venue">ICCI 2026. Springer, Lecture Notes in Networks and Systems, vol. 2063.</p><p class="sum">FairFareAI predicts ride surge pricing and its timing across Bengaluru’s 225 wards and flags emergency rides so surge can be capped. A Random Forest model scored best (MSE 10.99).</p><a href="https://doi.org/10.1007/978-3-032-31523-6_18">Read the paper</a><a href="https://github.com/melwin-11/fairfareai">Source code</a></li>
+      <li data-id="apple-academic-press" data-label="Apple Press" data-kind="Book chapter" data-year="2027" data-color="#2740d4" data-pages="420"><h3>Artificial Intelligence for Next Gen Green Vehicles</h3><p class="venue">Apple Academic Press, Frontiers of Mechanical and Industrial Engineering series. Forthcoming October 2027.</p><p class="sum">Chapter 6: Emerging Technologies and Environmental Impact of Electric and Hybrid Electric Vehicles: A Comprehensive Data Analysis.</p><a href="https://www.appleacademicpress.com/artificial-intelligence-for-next-gen-green-vehicles-driving-toward-a-sustainable-future/9781779649539">See the book</a></li>
+      <li data-id="stai-2026" data-label="STAI 2026" data-kind="Research paper" data-year="2026" data-color="#f2b92f" data-pages="220"><h3>Automated Pneumonia Diagnosis via SOTA Image Classifiers</h3><p class="venue"></p><p class="sum">Automated pneumonia diagnosis using state-of-the-art image classifiers.</p></li>
+      <li data-id="scis-2026" data-label="SCIS 2026" data-kind="Research paper" data-year="2026" data-color="#f4efe2" data-pages="240"><h3>Adaptive Multi Agent Digital Forensics Through LLM Based Tool Routing and Evidence Grounded Reasoning</h3><p class="venue"></p><p class="sum">A multi-agent approach to digital forensics in which an LLM routes each investigation step to the right forensic tool and grounds its conclusions in the evidence.</p></li>
+      <li data-id="patent" data-label="Patent" data-kind="Patent" data-year="2026" data-color="#13795b" data-pages="160"><h3>Computer-Implemented System and Method for Verifying Digital Forensic Investigation Findings</h3><p class="venue">Patent application no. 202641145691, dated December 11, 2026.</p><p class="sum">Investigators ask questions in natural language and an AI reasoning engine runs read-only forensic tools on disk-image data. Every inspection is logged for chain of custody, and each finding is checked against the forensic database before it is shown.</p></li>
     </ol>
-    <p class="sf-cap" aria-live="polite">Pick a book.</p>
-    <div class="sf-op" hidden role="region" aria-label="Book details">
-      <div class="sf-bx"><div class="sf-pg l"><span class="k"></span><h3></h3><p class="v"></p></div><div class="sf-pg r"><p class="s"></p><div class="sf-ac"></div></div></div>
-      <button class="sf-x" type="button">Put it back</button>
-    </div>
-  </div>
+  </research-shelf>
+  <noscript><style>research-shelf:not(:defined) ol{position:static;width:auto;height:auto;overflow:visible;clip-path:none}research-shelf li{margin:0 0 1.5rem;list-style:none}</style></noscript>
 </section>
 
 <section class="edu" id="education">
@@ -426,25 +393,11 @@ else{
   ScrollTrigger.addEventListener('scrollEnd',()=>tilt(0));
 }
 </script>
-<script>/* research shelf */
-(()=>{const sec=document.getElementById('research');if(!sec)return;
-const $=(s,r=sec)=>r.querySelector(s),stage=$('.sf-stage'),row=$('.sf-row'),cap=$('.sf-cap'),op=$('.sf-op'),bx=$('.sf-bx'),rp=$('.sf-pg.r'),lp=$('.sf-pg.l'),
-items=[...row.children],sps=items.map(l=>$('.sf-sp',l)),G=window.gsap,RM=matchMedia('(prefers-reduced-motion: reduce)').matches,idle=cap.textContent;let cur=-1;
-const say=i=>{cap.textContent=i<0?idle:items[i].dataset.t};
-sps.forEach((b,i)=>{b.onmouseenter=b.onfocus=()=>cur<0&&say(i);b.onmouseleave=b.onblur=()=>cur<0&&say(-1);b.onclick=()=>show(i);
- b.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();sps[(i+d+sps.length)%sps.length].focus()}}});
-function show(i){const li=items[i],v=$('.sf-vh',li),g=s=>$(s,v);cur=i;op.style.setProperty('--c',getComputedStyle(li).getPropertyValue('--c'));
- $('.k',lp).textContent=g('.k').textContent;$('h3',lp).textContent=g('h3').textContent;$('.v',lp).textContent=g('.v').textContent;$('.s',rp).textContent=g('.s').textContent;
- const ac=$('.sf-ac');ac.replaceChildren(...[...v.querySelectorAll('a')].map(a=>a.cloneNode(true)));
- if(!ac.children.length){const n=document.createElement('span');n.className='no';n.textContent='Link coming soon.';ac.append(n)}
- sps.forEach((b,j)=>b.setAttribute('aria-expanded',j==i));row.classList.add('dim');cap.style.visibility='hidden';op.hidden=false;stage.style.minHeight=Math.max(stage.offsetHeight,op.offsetHeight+24)+'px';
- if(G&&!RM){G.timeline().fromTo(bx,{scale:.6,y:50,opacity:0,rotateX:16},{scale:1,y:0,opacity:1,rotateX:0,duration:.55,ease:'back.out(1.5)'})
-  .fromTo(rp,{rotateY:-176},{rotateY:0,duration:.85,ease:'power3.out'},'<.15').from([...lp.children,...rp.children,...$('.sf-ac').children],{opacity:0,y:10,stagger:.05,duration:.3},'<.3')}
- $('.sf-x').focus({preventScroll:true});op.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})}
-function hide(){if(cur<0)return;const i=cur;cur=-1;const done=()=>{op.hidden=true;cap.style.visibility='';row.classList.remove('dim');stage.style.minHeight='';sps.forEach(b=>b.setAttribute('aria-expanded','false'));sps[i].focus();say(-1)};
- G&&!RM?G.to(bx,{scale:.7,y:40,opacity:0,duration:.3,onComplete:done}):done()}
-$('.sf-x').onclick=hide;addEventListener('keydown',e=>{if(e.key=='Escape')hide()});
-if(G&&!RM&&window.ScrollTrigger)G.from(items,{yPercent:i=>i%2?-28:28,opacity:0,duration:.8,stagger:.07,ease:'power3.out',scrollTrigger:{trigger:row,start:'top 85%',once:true}})})();
+<script>
+/* load the research shelf only when it is about to be seen, so it never slows the first paint */
+(()=>{const el=document.querySelector('research-shelf');if(!el)return;let done=0;
+const load=()=>{if(done)return;done=1;const s=document.createElement('script');s.src='/assets/shelf.js?v=1';s.defer=true;document.head.append(s)};
+'IntersectionObserver' in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){load();o.disconnect()}},{rootMargin:'600px'}).observe(el):load()})();
 </script>
 </body>
 </html>

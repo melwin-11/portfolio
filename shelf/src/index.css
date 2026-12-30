@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@source "./Bookshelf.tsx";
+@source "./main.tsx";
+
+/* Use the site's own font for "sans" books */
+@theme {
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+}
+
+:host { display: block; font-family: var(--font-sans); }
+/* The description is "full title, venue, summary" separated by blank lines */
+p[class*="mt-3.5"] { white-space: pre-line; }
+
+/* Slightly darker secondary text on the site's light background (dark mode keeps the component's own colours) */
+@media (prefers-color-scheme: light) {
+  [class*="text-neutral-500"] { color: #3d435c; }
+  [class*="text-neutral-600"] { color: #2a2f48; }
+}
